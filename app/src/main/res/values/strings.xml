@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Prueba Dos</string>
+
+    <!-- Mensajes de error -->
+    <string name="error_campo_obligatorio">Este campo es obligatorio</string>
+    <string name="error_longitud_usuario">Máximo 20 caracteres</string>
+    <string name="error_formato_clave">La clave debe tener 6-10 caracteres, al menos 1 mayúscula, 1 minúscula y 1 número</string>
+    <string name="error_claves_no_coinciden">Las claves no coinciden</string>
+    <string name="error_formato_email">Formato de email inválido</string>
+
+    <!-- Mensajes de éxito -->
+    <string name="registro_exitoso">%s registrado</string>
+</resources>
