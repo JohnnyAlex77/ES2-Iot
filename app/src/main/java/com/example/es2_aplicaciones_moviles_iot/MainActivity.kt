@@ -65,7 +65,7 @@ class MainActivity : AppCompatActivity() {
         val containerClaves = binding.containerClaves
 
         // Cambiar a orientación horizontal para las claves
-        containerClaves.orientation = LinearLayout.HORIZONTAL
+        containerClaves?.orientation = LinearLayout.HORIZONTAL
 
         // Configurar layout params para dividir el espacio
         val layoutParams = LinearLayout.LayoutParams(
